@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "perplexity": {
+      "command": "bun",
+      "args": ["c:\\Users\\admin\\Perplexity mcp\\perplexity-mcp-zerver\\build\\main.js"],
+      "env": {
+        "PERPLEXITY_BROWSER_DATA_DIR": "C:\\Users\\admin\\.perplexity-mcp",
+        "PERPLEXITY_PERSISTENT_PROFILE": "true"
+      }
+    }
+  }
+}

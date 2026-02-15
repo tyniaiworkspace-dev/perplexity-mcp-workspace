@@ -1,0 +1,11 @@
+{
+  "projectId": "Perplexity_mcp",
+  "rawProjectName": "Perplexity mcp",
+  "spaceId": "default",
+  "lastQuery": "Cleanup done so far for \"Perplexity mcp\" workspace: Created .gitignore (tmp_mcp_in.txt, node_modules, .env, etc.) Deleted .cursor/tmp_mcp_in.txt Updated AGENT_ZERO_VIDEO_RESEARCH.md transcript paths to docs/archive/ Moved 13 older perplexity_archive files to docs/archive/perplexity_archive/, kept 5 most recent in .cursor/perplexity_archive/ Workspace has NO git at root. cursor-comet-reinstall-pack has its own .git and repo (tyniaiworkspace-dev/cursor-comet-reinstall-pack). For \"update the github\": 1. Should we init git at workspace root and create a NEW GitHub repo for the whole workspace (docs, .cursor rules, _fresh-install-bundle, etc.)? If yes, what to name it? 2. Or only push cursor-comet-reinstall-pack to its existing repo with any local changes? 3. If we init at root: add cursor-comet-reinstall-pack as submodule, or .gitignore its .git to avoid nested repo conflicts? Give a single clear recommendation and the exact commands to run.",
+  "timestamp": "2026-02-15T15:57:12.573Z",
+  "currentFile": "C:\\Users\\admin\\Perplexity mcp\\.cursor\\perplexity_current.md",
+  "archiveFile": "C:\\Users\\admin\\Perplexity mcp\\.cursor\\perplexity_archive\\2026-02-15T15-57-12.md",
+  "responseLength": 2095,
+  "conversationMode": "continued"
+}

@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "comet": {
+      "command": "node",
+      "args": ["{{COMET_AUTO_SPACE_PATH}}"]
+    },
+    "comet-enhanced": {
+      "command": "node",
+      "args": ["{{COMET_MCP_ENHANCED_PATH}}"],
+      "env": {
+        "WORKSPACE_ROOT": "${workspaceFolder}",
+        "COMET_DEBUG_PORT": "9222"
+      }
+    },
+    "poe2-optimizer": {
+      "command": "poe2-mcp",
+      "args": []
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "{{YOUR_GITHUB_TOKEN}}"
+      }
+    }
+  }
+}

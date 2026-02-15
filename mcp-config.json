@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "perplexity": {
+      "command": "perlexity-web-mcp",
+      "env": {
+        "SESSION_TOKEN": "YOUR_SESSION_TOKEN_HERE",
+        "CSRF_TOKEN": "YOUR_CSRF_TOKEN_HERE"
+      }
+    }
+  }
+}

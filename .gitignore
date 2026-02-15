@@ -1,0 +1,26 @@
+# Cursor / MCP temp files
+.cursor/tmp_mcp_in.txt
+.cursor/tmp_*.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Script temp
+scripts/*.tmp
+scripts/*.log
+
+# Runtime / build
+node_modules/
+dist/
+build/
+.env
+*.env.local
+mcp-server-data/
+
+# Nested repos - push to their own GitHub repos
+cursor-comet-reinstall-pack/
+cursor-mcp-setup/
+poe2-mcp/

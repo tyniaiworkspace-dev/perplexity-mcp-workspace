@@ -1,0 +1,10 @@
+# Never commit these
+mcp.json
+*.env
+.env
+.env.local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

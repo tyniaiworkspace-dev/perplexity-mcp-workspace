@@ -1,0 +1,1 @@
+Historically, it has been a core intellectual and artistic center since at least the Enlightenment, earning the nickname “City of Light” for its role in education and ideas. britannica ​
