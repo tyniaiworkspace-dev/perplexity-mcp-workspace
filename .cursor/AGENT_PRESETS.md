@@ -43,6 +43,22 @@ Constraints:
 
 ---
 
+## Usage examples
+
+**Project Lead preset:**
+- "I want to add a new MCP server. Plan the steps."
+- "Refactor the space-registry scripts — break it down for me."
+- "I need to migrate from X to Y. What's the order of work?"
+
+**Researcher preset:**
+- "Compare yt-dlp vs youtube-transcript-api for fetching captions."
+- "What's the best way to validate MCP config JSON? Include schema options."
+- "Research Agent Zero vs OpenClaw — pros, cons, and when to use each."
+
+**Note:** MCP config files (e.g. `mcp-comet-enhanced-example.json`) should be validated against the MCP schema before use. See [modelcontextprotocol](https://modelcontextprotocol.io) for schema.
+
+---
+
 ## Quick reference
 
 | Preset | When to use |

@@ -18,6 +18,10 @@ dist/
 build/
 .env
 *.env.local
+*.env.*.local
+*.key
+*.pem
+*credentials*
 mcp-server-data/
 
 # Nested repos - push to their own GitHub repos

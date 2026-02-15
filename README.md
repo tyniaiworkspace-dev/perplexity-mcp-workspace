@@ -2,6 +2,18 @@
 
 Cursor + Comet MCP + Perplexity setup bundle and documentation.
 
+## Clone
+
+```powershell
+git clone https://github.com/tyniaiworkspace-dev/perplexity-mcp-workspace.git
+cd perplexity-mcp-workspace
+```
+
+If nested repos are added as submodules later:
+```powershell
+git clone --recurse-submodules https://github.com/tyniaiworkspace-dev/perplexity-mcp-workspace.git
+```
+
 ## Structure
 
 | Folder | Purpose |
@@ -20,3 +32,7 @@ Cursor + Comet MCP + Perplexity setup bundle and documentation.
 - **Rules:** `.cursor/rules/` (agent-roles-instruments, comet-mcp-usage)
 - **Presets:** `.cursor/AGENT_PRESETS.md`
 - **Research:** `docs/AGENT_ZERO_VIDEO_RESEARCH.md`
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
